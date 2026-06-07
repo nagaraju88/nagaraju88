@@ -61,14 +61,6 @@ Personal resume website built using HTML, CSS, and JavaScript and deployed on Ne
 
 ---
 
-### 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nagaraju88&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nagaraju88&layout=compact)
-
----
-
 ### 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/nagaraju-govindhula/
