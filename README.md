@@ -1,6 +1,6 @@
-# Hi 👋 I'm Nagaraju
+# Hi 👋 I'm Nagaraju Govindula
 
-## Senior .NET Developer | .NET Core | ASP.NET MVC | Web API | C# | SQL 
+## Senior .NET Developer
 
 ---
 
